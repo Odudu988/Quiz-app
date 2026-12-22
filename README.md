@@ -1,23 +1,31 @@
 Quiz App
 
-A browser-based multiple-choice quiz built with HTML, CSS, and vanilla JavaScript. It presents users with a set of questions, provides immediate answer feedback, and displays a final score.
+A responsive, browser-based multiple-choice quiz application built with HTML5, CSS3, and vanilla JavaScript. It features timed questions, instant answer feedback, score tracking, and a theme switcher.
+
+Live Demo
+
+"Open the Quiz App" (https://odudu988.github.io/Quiz-app/)
 
 Features
 
-- 10 pre-written multiple-choice questions.
+- 10 multiple-choice questions.
 - 60-second countdown for each question.
-- Immediate feedback when an answer is selected.
-- Correct and incorrect answers are highlighted with different colours.
-- Automatic progression to the next question after answering or when time runs out.
-- Final score display.
-- Restart option to take the quiz again.
-- Dark theme toggle.
+- Automatic progression after an answer is selected or time runs out.
+- Instant feedback for correct and incorrect answers.
+- Correct answers are highlighted after each question.
+- Final score displayed when the quiz is completed.
+- Best score saved in the browser using Local Storage.
+- Restart confirmation to prevent accidental loss of progress.
+- Light and dark themes.
+- Theme preference saved across page refreshes.
+- Responsive layout for mobile and desktop screens.
+- Keyboard-friendly buttons and accessible feedback announcements.
 
 Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript (vanilla)
+- HTML5: Page structure and content.
+- CSS3: Styling, responsive layout, themes, and visual feedback.
+- JavaScript: Quiz logic, countdown timer, score tracking, and browser storage.
 
 Project Structure
 
@@ -37,15 +45,18 @@ No additional packages or build tools are required.
 
 What I Practised
 
-- Selecting and updating page elements with JavaScript.
-- Creating answer buttons dynamically.
-- Handling user interactions and checking answers.
-- Managing a countdown with JavaScript timers.
-- Tracking quiz progress and score.
-- Updating the interface with CSS classes.
+- Manipulating HTML elements with JavaScript.
+- Creating interactive buttons dynamically.
+- Handling user events and answer validation.
+- Managing countdown timers with JavaScript.
+- Tracking quiz progress and scores.
+- Using Local Storage to save user preferences and best scores.
+- Applying responsive CSS and dark-mode styling.
+- Improving accessibility and user experience.
 
 Author
 
 Ekwo Odudu
 
 - GitHub: "@Odudu988" (https://github.com/Odudu988)
+- Repository: "Quiz App" (https://github.com/Odudu988/Quiz-app)
