@@ -76,6 +76,8 @@ button {
   background: var(--button-bg);
   color: #ffffff;
   cursor: pointer;
+  display: block;
+  margin: 18px auto 0;
   transition: background-color 0.2s, transform 0.2s;
 }
 
