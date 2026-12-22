@@ -1,33 +1,46 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A browser-based quiz application with timed questions, instant feedback, score tracking and dark mode.">
   <title>Quiz App</title>
   <link rel="stylesheet" href="style.css">
+  <script src="design.js" defer></script>
 </head>
 <body>
-
-  <div class="container">
-    <header>
+  <main class="container">
+    <header class="app-header">
       <h1>Quiz App</h1>
-      <button id="theme" >Theme &#127769;</button>
-      <div id="progress">Question 1 of 10</div>
+      <button id="theme" type="button" aria-pressed="false">
+        Dark mode
+      </button>
     </header>
 
-    <div id="quiz-box">
-      <div id="timer"> Time left: <span id="time">60</span> secs</div>
-      <div id="question">Loading question...</div>
-      <div id="answers"></div>
-      <div id="feedback"></div>
-    </div>
+    <section id="quiz-box" aria-label="Quiz">
+      <div class="quiz-info">
+        <p id="progress" aria-live="polite">Question 1 of 10</p>
+        <p id="timer" role="timer">Time left: <span id="time">60</span> seconds</p>
+      </div>
 
-    <div id="result" class="hidden">
-      <h2>Your Score: <span id="score"></span>/10</h2>
-      <button id="restart">Restart Quiz</button>
-    </div>
-  </div>
+      <h2 id="question">Loading question...</h2>
 
-  <script src="design.js"></script>
+      <div id="answers" class="answers"></div>
+
+      <p id="feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="result" class="hidden" aria-live="polite">
+      <h2>Quiz Completed!</h2>
+      <p class="result-score">
+        Your Score: <span id="score">0</span>/10
+      </p>
+      <p class="best-score">
+        Best Score: <span id="best-score">0</span>/10
+      </p>
+      <button id="restart" type="button">Restart Quiz</button>
+    </section>
+  </main>
 </body>
 </html>
